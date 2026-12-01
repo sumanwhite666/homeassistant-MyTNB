@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="bolt" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="55%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded app badge -->
+  <rect x="24" y="24" width="464" height="464" rx="108" fill="url(#bg)"/>
+  <rect x="36" y="36" width="440" height="440" rx="96" fill="none" stroke="rgba(125,211,252,0.28)" stroke-width="4"/>
+
+  <!-- Smart meter house roof outline -->
+  <path d="M120 228 L256 112 L392 228" fill="none" stroke="#38bdf8" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+  <path d="M156 218 L156 364 C156 378 168 390 182 390 L330 390 C344 390 356 378 356 364 L356 218" fill="none" stroke="rgba(148,163,184,0.45)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- ToU Peak (amber) & Off-Peak (cyan) pulse bars at base -->
+  <rect x="190" y="324" width="22" height="40" rx="6" fill="#38bdf8"/>
+  <rect x="224" y="302" width="22" height="62" rx="6" fill="#f59e0b"/>
+  <rect x="258" y="314" width="22" height="50" rx="6" fill="#38bdf8"/>
+  <rect x="292" y="288" width="22" height="76" rx="6" fill="#22c55e"/>
+
+  <!-- Central lightning bolt -->
+  <polygon points="274,148 206,258 256,258 238,334 312,220 262,220" fill="url(#bolt)" stroke="#0f172a" stroke-width="6" stroke-linejoin="round"/>
+
+  <!-- Subtle energy arc -->
+  <path d="M96 398 Q256 438 416 398" fill="none" stroke="url(#wave)" stroke-width="8" stroke-linecap="round"/>
+</svg>

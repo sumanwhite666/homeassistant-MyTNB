@@ -1,0 +1,65 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to MyTNB",
+        "description": "Sign in with your myTNB account email and password. All linked electricity accounts will be discovered automatically.",
+        "data": {
+          "username": "Email",
+          "password": "Password"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Reauthenticate MyTNB",
+        "description": "The password for {username} is no longer valid. Enter the new password.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to MyTNB servers",
+      "invalid_auth": "Invalid email or password",
+      "unknown": "Unexpected error"
+    },
+    "abort": {
+      "already_configured": "This MyTNB account is already configured",
+      "reauth_successful": "Reauthentication was successful"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "MyTNB options",
+        "data": {
+          "update_interval_hours": "Polling interval (hours)"
+        },
+        "data_description": {
+          "update_interval_hours": "How often to poll myTNB mobile APIs (1–24 hours)."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "usage_current_cycle": { "name": "Current cycle usage" },
+      "cost_current_cycle": { "name": "Current cycle cost" },
+      "cost_projected": { "name": "Projected bill cost" },
+      "usage_latest": { "name": "Latest daily usage" },
+      "usage_latest_peak": { "name": "Latest daily peak usage" },
+      "usage_latest_offpeak": { "name": "Latest daily off-peak usage" },
+      "cost_latest": { "name": "Latest daily cost" },
+      "amount_due": { "name": "Amount due" },
+      "bill_due_date": { "name": "Bill due date" },
+      "usage_trend_pct": { "name": "Usage trend" },
+      "usage_monthly": { "name": "Last billed month usage" },
+      "daily_average_kwh": { "name": "Daily average usage" },
+      "effective_tariff_rate": { "name": "Effective tariff rate" },
+      "peak_share_pct": { "name": "Peak load share" },
+      "estimated_co2_kg": { "name": "Estimated CO2" },
+      "recommended_budget": { "name": "Recommended energy budget" },
+      "anomaly_spike_count": { "name": "Consumption spike days" },
+      "account_status": { "name": "Account status" }
+    }
+  }
+}

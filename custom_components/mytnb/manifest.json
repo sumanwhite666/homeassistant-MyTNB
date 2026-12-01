@@ -1,0 +1,11 @@
+{
+  "domain": "mytnb",
+  "name": "Tenaga Nasional (myTNB)",
+  "codeowners": ["@sumanwhite666"],
+  "config_flow": true,
+  "dependencies": ["recorder"],
+  "documentation": "https://github.com/sumanwhite666/homeassistant-MyTNB",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/sumanwhite666/homeassistant-MyTNB/issues",
+  "version": "2.0.0"
+}
